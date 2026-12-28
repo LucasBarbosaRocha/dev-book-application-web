@@ -1,0 +1,5 @@
+.env
+/webapp
+.idea/
+.vscode/
+.DS_Store
